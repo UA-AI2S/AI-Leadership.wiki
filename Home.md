@@ -50,7 +50,7 @@ Demonstrate and practice AI-assisted email drafting, memo composition, and stake
 **Concept: What Makes a Great Prompt(3 minutes)** <br>
 Before the demo, introduce the CARE prompting framework. Write it visibly on screen or whiteboard:
 
-THE CARE FRAMEWORK FOR EXECUTIVE PROMPTING
+### THE CARE FRAMEWORK FOR EXECUTIVE PROMPTING
 --
 C — CONTEXT     Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> A — ACTION      State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> R — RESULT      Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>E — EXAMPLE     (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
 
@@ -103,6 +103,28 @@ participants should reflect on before attending.
 
 > 💡 **Tip:** Point out how AI formatted time blocks, added purpose statements, and generated pre-read questions the facilitator didn't 
 > specify — this is AI augmenting judgment, not replacing it.
+
+
+**Hands-On Activity — 8 minutes**
+
+
+
+PARTICIPANT ACTIVITY 1 — YOUR EMAIL, RIGHT NOW
+--
+
+Instructions: Think of one email you need to write this week — a faculty concern, a donor acknowledgment, a committee request, a policy clarification. Open your preferred tool (Copilot, Gemini, or Claude). Use the CARE framework. 
+
+Write your prompt now. Send the email draft to yourself. You will refine it once at home. 
+
+Pair debrief (2 min): Share with your neighbor — what surprised you? What needed editing? What was better than you expected? 
+
+Facilitator: Call on 2 volunteers to share what they wrote. Emphasize that the prompt is the skill — the better the context, the better the output.
+
+
+
+
+
+
 
 ***
 
@@ -168,8 +190,133 @@ mitigations.
 
 >💡 **Tip:** Claude's strength is multi-step reasoning and structured document production. Notice it asks clarifying questions before drafting >— this is the 'brilliant colleague' model.
 
+**Pair Activity — 5 minutes** <br>
+
+PARTICIPANT ACTIVITY 2 — DECISION SCENARIO
+--
+With a partner, identify ONE real strategic question or decision you are currently working on. It might be: a committee recommendation, a resource allocation choice, a policy revision, or a programmatic expansion. 
+
+Use Claude or Gemini to ask: 'What are the 4 most important considerations a university Dean/VP/Director should weigh before deciding [your scenario]?' 
+
+Discuss: Did AI surface any dimension you hadn't considered? What would you need to add or correct?
+
+
+***
 
 
 
+⏸  5-MINUTE BREAK  (1:00 – 1:05) <br> Facilitator: reset the room, refill water, and check that all participants can access their chosen AI tool for Module 5 hands-on work.
+--
+
+***
 
 
+
+1:05 – 1:25 | MODULE 4:  Responsible AI — Privacy, Ethics & UArizona Policy | 20 minutes
+-- | -- | --
+
+
+
+**Purpose** <br>
+
+Establish confident, non-anxious literacy around AI risks. Leaders need to use AI boldly — and they need a clear mental model of what to protect. Anxiety and vagueness are the enemies of good institutional AI governance.
+
+**U of Arizona Data Classification for AI Use  (6 minutes)** <br>
+Frame with a simple 3-tier model. Facilitator presents this table:
+
+
+TIER | DATA TYPE — EXAMPLES | AI USE GUIDANCE
+-- | -- | --
+🟢  GREEN (Public) | Published policies, public reports, strategic plans, press releases, publicly available research | ✅  All tools safe to use. No restrictions.
+🟡  YELLOW (Internal) | Internal memos, budget drafts, personnel performance aggregates (anonymized), operational plans, committee minutes | ⚠️  Use U of A GenAI platform or Microsoft Copilot (M365 enterprise). Anonymize before uploading to consumer tools.
+🔴  RED (Restricted) | Student records (FERPA), employee PII, HIPAA-protected health data, legal counsel communications, donor confidential data, active personnel decisions | 🚫  Do NOT enter into any AI tool — including M365 Copilot — without explicit ORAI clearance and a Data Processing Agreement in place.
+
+**The SAFE Decision Rule  (3 minutes)** <br>
+Teach participants a simple mental check before any AI interaction:
+
+
+THE SAFE CHECK — Before You Paste Into AI
+--
+S — SENSITIVE?     Would this data harm a person (student, employee, donor) if it appeared in a news article? <br> A — AUTHORIZED?    Has ORAI or institutional policy explicitly cleared this data category for this tool? <br> F — FINDABLE?      Could this data uniquely identify an individual even without their name attached? <br> E — ESSENTIAL?     Is this specific data actually necessary for the AI task, or can I describe it in general terms?  If ANY answer is YES, STOP. Use the U of A GenAI platform, consult ORAI, or proceed without the sensitive data.
+
+**Key Compliance Points  (5 minutes)** <br>
+* FERPA: Any data that identifies a specific student — name, ID, grades, enrollment status, financial aid — is FERPA-protected. Even aggregate data can be FERPA-sensitive if the class size is small enough to enable identification.
+* HIPAA: Any health or wellness data about employees or students. This includes Employee Assistance Program records and disability accommodations.
+* Attorney-Client Privilege: Communications with UArizona General Counsel are privileged. Never paste legal counsel emails into an AI tool.
+* Vendor Security: Microsoft Copilot in M365 enterprise does NOT train on your data. Consumer tools (ChatGPT free tier, Claude.ai free tier, Gemini free tier) may. Use enterprise or institutional accounts.
+
+**Discussion — 6 minutes** <br>
+FACILITATED DISCUSSION QUESTIONS
+--
+1. What is one type of work you do regularly where you think AI could help, but you have been uncertain whether it is appropriate to use AI for?  <br>2. As leaders, you model behavior for your units. What would you want your direct reports to understand about responsible AI use that you are now confident about?  <br>3. What governance questions do you want ORAI to answer before you feel confident recommending AI use within your college or division?
+
+
+***
+
+
+1:25 – 1:45 | MODULE 5:  Building Your Executive Prompt Library | 20 minutes
+-- | -- | --
+
+
+**Purpose** <br>
+Transform every participant from an AI consumer into an AI director. A prompt library is a professional asset — the difference between using AI occasionally and integrating it as a reliable colleague.
+
+**Core Concept: The Anatomy of a Power Prompt  (3 minutes)** <br>
+Display on screen and walk through this structure:
+
+
+ANATOMY OF A UNIVERSITY EXECUTIVE POWER PROMPT
+--
+1.  ROLE ASSIGNMENT:     'Act as an experienced Chief of Staff at a major research university...' <br>2.  CONTEXT:             '...I am preparing a recommendation to the Provost on...' <br>3.  AUDIENCE:            '...The audience is the Board of Trustees, who are non-academic but financially sophisticated...' <br>4.  TASK:                '...Draft a two-page executive summary that...' <br>5.  CONSTRAINTS:         '...Use plain language (no academic jargon). Include exactly 3 recommendations. Keep to 400 words.' <br>6.  FORMAT:              '...Structure as: Situation / Recommendation / Risk / Next Step.' <br>7.  TONE:                '...The tone should be confident, measured, and solution-oriented.'  You do not need all 7 elements every time. But the more you provide, the better the output.
+
+
+**Guided Activity — Build YOUR Library  (12 minutes)**
+PARTICIPANT ACTIVITY 3 — CREATE 3 PERSONAL PROMPTS
+
+Open a blank document (Word, Google Doc, or Notes). Title it 'My Executive Prompt Library — [Your Name]'
+
+Step 1 (4 min): Choose 3 tasks from your own leadership role that consume significant time each week. Examples: approving requests, drafting responses to constituents, preparing for standing meetings, reviewing reports.
+
+Step 2 (6 min): Write a prompt for each task using the anatomy above. Test ONE of them right now in your preferred AI tool.
+
+Step 3 (2 min): Refine the prompt based on the output. This iteration — prompt → output → refine → better output — is the core skill of AI leadership.
+
+You will receive the complete Executive Prompt Library in the appendix of this guide with 30+ starter templates to expand your library from.
+
+**Group Debrief — 5 minutes**<br>
+Facilitator calls on 3–4 volunteers:
+* "What task did you choose? Read us your prompt."
+* "What did the AI produce? Was it useful immediately, or did it need refinement?"
+* "What would you change in the prompt to make it better?"
+
+Close by making the key point: the participants who get the most from AI are not those who use it most often — they are those who have invested time in building precise prompts that they refine and reuse.
+
+***
+
+1:45 – 2:00 | CLOSING:  Commitments & Your 30-Day AI Action Plan | 15 minutes
+-- | -- | --
+
+**Reflection — 3 minutes** <br>
+Ask participants to write a 60-second response to:
+* "The AI capability I will use first, starting this week, is __________."
+* "The one boundary I will enforce in my unit around AI use is __________."
+
+**The 30-Day AI Leadership Challenge** <br>
+Distribute or share the following challenge card:
+
+
+30-DAY AI LEADERSHIP CHALLENGE — University of Arizona
+--
+WEEK 1  —  COMMUNICATIONS:  Use AI to draft every substantial email (>3 paragraphs) this week. Compare time spent vs. your usual approach. 
+
+WEEK 2  —  MEETING PREP:  Use AI to generate your agenda AND your pre-read questions for every meeting you chair. Ask your team if meeting quality improved.  
+
+WEEK 3  —  DOCUMENT SYNTHESIS:  Upload one strategic document or report you need to read into NotebookLM. Ask it your top 5 questions instead of reading linearly.  
+
+WEEK 4  —  SHARE & LEAD:  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.  AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
+
+
+***
+
+Created: 07/14/2026 (C. Lizárraga)
+Update: 07/14/2026 (C. Lizárraga)
