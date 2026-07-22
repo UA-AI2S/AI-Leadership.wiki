@@ -330,7 +330,9 @@ Distribute or share the following challenge card:
 
 **WEEK 3  —  DOCUMENT SYNTHESIS:**  Upload one strategic document or report you need to read into NotebookLM. Ask it your top 5 questions instead of reading linearly.  
 
-**WEEK 4  —  SHARE & LEAD:**  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.   <br><br>AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
+**WEEK 4  —  SHARE & LEAD:**  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.   
+
+<br><br>**AFTER 30 DAYS:**  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
 
 
 ***
