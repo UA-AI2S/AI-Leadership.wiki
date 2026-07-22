@@ -1,5 +1,5 @@
 
-<p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Tools_phone.jpeg" width=600>
+<p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Tools_phone.jpeg" width=500>
 
 ***
 
