@@ -1,3 +1,11 @@
+
+<p><img src="https://images.unsplash.com/photo-1775185172698-4d80956b55f6?q=80&w=1438&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
+
+
+**Image credit:** [Galina Nelyubova](https://unsplash.com/@galka_nz). Unsplash.com.
+
+***
+
 * **Q: 'Can AI replace my assistant or my staff?'** <br>
 Suggested response: AI is a productivity multiplier, not a replacement. The evidence from peer institutions shows that the professionals who work alongside AI become significantly more productive — and more valuable — because they can focus on higher-order work. UArizona's position is that AI should augment the excellent people we have, not substitute for them. The risk is actually the reverse: institutions that don't build AI fluency across their workforce fall behind those that do.
 
