@@ -1,4 +1,10 @@
-Welcome to the AI-Leadership wiki!
+## Welcome to the AI-Leadership Trainings!
+
+<p><img src="https://images.unsplash.com/photo-1739036868260-c26b292cd85d?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
+
+**Image credit:** [Igor Omilaev](https://unsplash.com/@omilaev). Unsplash.com.
+
+***
 
 ### Learning Objectives & Session Design
 
@@ -61,7 +67,7 @@ Demonstrate and practice AI-assisted email drafting, memo composition, and stake
 Before the demo, introduce the CARE prompting framework. Write it visibly on screen or whiteboard:
 
 ### THE CARE FRAMEWORK FOR EXECUTIVE PROMPTING
-C — CONTEXT:  Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> A — ACTION:     State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> R — RESULT: Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>E — EXAMPLE:   (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
+**C — CONTEXT:**  Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> **A — ACTION:**     State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> **R — RESULT:** Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>**E — EXAMPLE:**   (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
 
 Think of AI as a brilliant new chief of staff who knows nothing about U of Arizona yet. Brief it like you would brief a person.
 
@@ -246,13 +252,13 @@ Teach participants a simple mental check before any AI interaction:
 
 THE SAFE CHECK — Before You Paste Into AI
 --
-S — SENSITIVE?     Would this data harm a person (student, employee, donor) if it appeared in a news article? <br> A — AUTHORIZED?    Has ORAI or institutional policy explicitly cleared this data category for this tool? <br> F — FINDABLE?      Could this data uniquely identify an individual even without their name attached? <br> E — ESSENTIAL?     Is this specific data actually necessary for the AI task, or can I describe it in general terms?  <br>If ANY answer is YES, STOP. Use the U of A GenAI platform, consult ORAI, or proceed without the sensitive data.
+**S — SENSITIVE?**     Would this data harm a person (student, employee, donor) if it appeared in a news article? <br> A — AUTHORIZED?    Has ORAI or institutional policy explicitly cleared this data category for this tool? <br> **F — FINDABLE?**     Could this data uniquely identify an individual even without their name attached? <br> **E — ESSENTIAL?**    Is this specific data actually necessary for the AI task, or can I describe it in general terms?  <br>If ANY answer is YES, STOP. Use the U of A GenAI platform, consult ORAI, or proceed without the sensitive data.
 
 **Key Compliance Points  (5 minutes)** <br>
-* FERPA: Any data that identifies a specific student — name, ID, grades, enrollment status, financial aid — is FERPA-protected. Even aggregate data can be FERPA-sensitive if the class size is small enough to enable identification.
-* HIPAA: Any health or wellness data about employees or students. This includes Employee Assistance Program records and disability accommodations.
-* Attorney-Client Privilege: Communications with UArizona General Counsel are privileged. Never paste legal counsel emails into an AI tool.
-* Vendor Security: Microsoft Copilot in M365 enterprise does NOT train on your data. Consumer tools (ChatGPT free tier, Claude.ai free tier, Gemini free tier) may. Use enterprise or institutional accounts.
+* **FERPA:** Any data that identifies a specific student — name, ID, grades, enrollment status, financial aid — is FERPA-protected. Even aggregate data can be FERPA-sensitive if the class size is small enough to enable identification.
+* **HIPAA:** Any health or wellness data about employees or students. This includes Employee Assistance Program records and disability accommodations.
+* **Attorney-Client Privilege:** Communications with UArizona General Counsel are privileged. Never paste legal counsel emails into an AI tool.
+* **Vendor Security:** Microsoft Copilot in M365 enterprise does NOT train on your data. Consumer tools (ChatGPT free tier, Claude.ai free tier, Gemini free tier) may. Use enterprise or institutional accounts.
 
 **Discussion — 6 minutes** <br>
 FACILITATED DISCUSSION QUESTIONS
@@ -276,7 +282,9 @@ Display on screen and walk through this structure:
 
 ANATOMY OF A UNIVERSITY EXECUTIVE POWER PROMPT
 --
-1.  ROLE ASSIGNMENT:     'Act as an experienced Chief of Staff at a major research university...' <br>2.  CONTEXT:             '...I am preparing a recommendation to the Provost on...' <br>3.  AUDIENCE:            '...The audience is the Board of Trustees, who are non-academic but financially sophisticated...' <br>4.  TASK:                '...Draft a two-page executive summary that...' <br>5.  CONSTRAINTS:         '...Use plain language (no academic jargon). Include exactly 3 recommendations. Keep to 400 words.' <br>6.  FORMAT:              '...Structure as: Situation / Recommendation / Risk / Next Step.' <br>7.  TONE:                '...The tone should be confident, measured, and solution-oriented.'  <br><br>You do not need all 7 elements every time. But the more you provide, the better the output.
+**1.  ROLE ASSIGNMENT:**     'Act as an experienced Chief of Staff at a major research university...' <br>2.  **CONTEXT:**             '...I am preparing a recommendation to the Provost on...' <br>**3.  AUDIENCE:**            '...The audience is the Board of Trustees, who are non-academic but financially sophisticated...' <br>**4.  TASK:**                '...Draft a two-page executive summary that...' <br>**5.  CONSTRAINTS:**         '...Use plain language (no academic jargon). Include exactly 3 recommendations. Keep to 400 words.' <br>**6.  FORMAT:**              '...Structure as: Situation / Recommendation / Risk / Next Step.' <br>7.  TONE:                '...The tone should be confident, measured, and solution-oriented.'  
+
+<br><br>You do not need all 7 elements every time. But the more you provide, the better the output.
 
 
 **Guided Activity — Build YOUR Library  (12 minutes)**
@@ -284,11 +292,11 @@ PARTICIPANT ACTIVITY 3 — CREATE 3 PERSONAL PROMPTS
 
 Open a blank document (Word, Google Doc, or Notes). Title it 'My Executive Prompt Library — [Your Name]'
 
-Step 1 (4 min): Choose 3 tasks from your own leadership role that consume significant time each week. Examples: approving requests, drafting responses to constituents, preparing for standing meetings, reviewing reports.
+**Step 1 (4 min):** Choose 3 tasks from your own leadership role that consume significant time each week. Examples: approving requests, drafting responses to constituents, preparing for standing meetings, reviewing reports.
 
-Step 2 (6 min): Write a prompt for each task using the anatomy above. Test ONE of them right now in your preferred AI tool.
+**Step 2 (6 min):** Write a prompt for each task using the anatomy above. Test ONE of them right now in your preferred AI tool.
 
-Step 3 (2 min): Refine the prompt based on the output. This iteration — prompt → output → refine → better output — is the core skill of AI leadership.
+**Step 3 (2 min):** Refine the prompt based on the output. This iteration — prompt → output → refine → better output — is the core skill of AI leadership.
 
 You will receive the complete Executive Prompt Library in the appendix of this guide with 30+ starter templates to expand your library from.
 
@@ -316,16 +324,16 @@ Distribute or share the following challenge card:
 
 30-DAY AI LEADERSHIP CHALLENGE — University of Arizona
 --
-WEEK 1  —  COMMUNICATIONS:  Use AI to draft every substantial email (>3 paragraphs) this week. Compare time spent vs. your usual approach. 
+**WEEK 1  —  COMMUNICATIONS:**  Use AI to draft every substantial email (>3 paragraphs) this week. Compare time spent vs. your usual approach. 
 
-WEEK 2  —  MEETING PREP:  Use AI to generate your agenda AND your pre-read questions for every meeting you chair. Ask your team if meeting quality improved.  
+**WEEK 2  —  MEETING PREP:**  Use AI to generate your agenda AND your pre-read questions for every meeting you chair. Ask your team if meeting quality improved.  
 
-WEEK 3  —  DOCUMENT SYNTHESIS:  Upload one strategic document or report you need to read into NotebookLM. Ask it your top 5 questions instead of reading linearly.  
+**WEEK 3  —  DOCUMENT SYNTHESIS:**  Upload one strategic document or report you need to read into NotebookLM. Ask it your top 5 questions instead of reading linearly.  
 
-WEEK 4  —  SHARE & LEAD:  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.   <br><br>AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
+**WEEK 4  —  SHARE & LEAD:**  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.   <br><br>AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
 
 
 ***
 
 Created: 07/14/2026 (C. Lizárraga)
-Update: 07/21/2026 (C. Lizárraga)
+Update: 07/22/2026 (C. Lizárraga)
