@@ -1,3 +1,9 @@
+<p><img src="https://images.unsplash.com/photo-1674027444485-cec3da58eef4?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
+
+**Image credit:** [Growtika](https://unsplash.com/@growtika). Unsplash.com.
+
+***
+
 This library contains 30+ ready-to-use prompt templates organized by leadership task. Copy these prompts, personalize the bracketed fields, and save to your own library. Each prompt specifies the recommended tool, though most work across all platforms.
 
 Conventions:  [BRACKETS] = Replace with your specific information.  ★ = Facilitator recommended for demo.
@@ -117,7 +123,7 @@ Create a structured agenda with:
 (4) A clear owner for each agenda item.
 ```
 
-> 💡 Tip: After generating, ask: 'Identify which items could be moved to async communication before the meeting to save time for the decision item.'
+> **💡 Tip:** After generating, ask: 'Identify which items could be moved to async communication before the meeting to save time for the decision item.'
 
 📝  2.2  Meeting Minutes Summary   ▶  Microsoft Copilot (M365) · Claude
 --
@@ -126,7 +132,7 @@ Below are raw notes from a [MEETING TYPE] I chaired on [DATE]. Attendees include
 
 Raw notes: [PASTE YOUR NOTES — anonymize attendees if using a consumer tool]
 ```
-> 💡 Tip: M365 Copilot in Teams can do this automatically from a meeting transcript. If using Teams meetings, explore the built-in meeting recap feature before doing it manually.
+> **💡 Tip:** M365 Copilot in Teams can do this automatically from a meeting transcript. If using Teams meetings, explore the built-in meeting recap feature before doing it manually.
 
 📝  2.3  One-on-One Meeting Preparation   ▶  Claude · Gemini
 --
@@ -137,7 +143,7 @@ Generate: (1) 5 thoughtful check-in questions to open the meeting, (2) 3 strateg
 
 Tone: Collegial, curious, not interrogative.
 ```
-> 💡 Tip: Provide more context for better questions. You can paste your last email exchange (anonymized) and ask AI to identify themes worth addressing.
+> **💡 Tip:** Provide more context for better questions. You can paste your last email exchange (anonymized) and ask AI to identify themes worth addressing.
 
 ### CATEGORY 3 — Strategic Planning & Decision Support
 
@@ -156,7 +162,7 @@ Write a structured 1–2 page decision memo with these sections:
 Tone: Confident, evidence-based, concise.
 ```
 
-> 💡 Tip: Claude excels at structured document production. After the first draft, ask: 'Sharpen the Recommendation section — make it more direct and remove any hedging language.'
+> **💡 Tip:** Claude excels at structured document production. After the first draft, ask: 'Sharpen the Recommendation section — make it more direct and remove any hedging language.'
 
 📝  3.2  SWOT Analysis for a University Initiative   ▶  Claude · Gemini
 --
@@ -168,7 +174,7 @@ For each quadrant (Strengths, Weaknesses, Opportunities, Threats), provide 4 sub
 After the SWOT, add a 'Strategic Implication' paragraph: what does this SWOT suggest about whether to proceed?
 ```
 
-> 💡 Tip: Follow up with: 'Now identify the single most critical threat we should address first if we proceed, and suggest a mitigation strategy.'
+> **💡 Tip:** Follow up with: 'Now identify the single most critical threat we should address first if we proceed, and suggest a mitigation strategy.'
 
 📝  3.3  Scenario Planning — Three Futures   ▶  Anthropic Claude · Gemini
 --
@@ -184,7 +190,7 @@ For each scenario, describe: (1) Key characteristics, (2) Indicators we would se
 Format as a comparison table.
 ```
 
-> 💡 Tip: Scenario planning is where Claude's reasoning depth shines. Provide as much institutional context as is publicly appropriate — it significantly improves output quality.
+> **💡 Tip:** Scenario planning is where Claude's reasoning depth shines. Provide as much institutional context as is publicly appropriate — it significantly improves output quality.
 
 📝  3.4  Strategic Priorities Communication to Unit   ▶  Claude · Microsoft Copilot
 --
@@ -196,7 +202,7 @@ Write a compelling, authentic message from me that: (1) Connects these prioritie
 Tone: Inspirational but honest. Not corporate. Length: 4–5 paragraphs.
 ```
 
-> 💡 Tip: After drafting, paste in 2–3 sentences from something you actually wrote recently and ask: 'Revise the draft to match the voice and rhythm of this writing sample.'
+> **💡 Tip:** After drafting, paste in 2–3 sentences from something you actually wrote recently and ask: 'Revise the draft to match the voice and rhythm of this writing sample.'
 
 
 
@@ -216,7 +222,7 @@ I have uploaded [NUMBER] documents related to [TOPIC]. Please provide:
 Cite specific documents and page locations for every claim.
 ```
 
-> 💡 Tip: The citation requirement is critical — it forces NotebookLM to ground every statement in your actual documents, eliminating hallucination risk.
+> **💡 Tip:** The citation requirement is critical — it forces NotebookLM to ground every statement in your actual documents, eliminating hallucination risk.
 
 📝  4.2  Policy Brief Summary (Any Long Document)   ▶  NotebookLM · Claude · Gemini
 --
@@ -247,7 +253,7 @@ I am researching how peer institutions handle [TOPIC — AI governance, online p
 
 ```
 
-> 💡 Tip: Claude has strong training data on higher education policy. Follow up with: 'What questions should I be asking that I haven't considered yet?'
+> **💡 Tip:** Claude has strong training data on higher education policy. Follow up with: 'What questions should I be asking that I haven't considered yet?'
 
 
 
@@ -263,7 +269,7 @@ Write a compelling 1-page budget narrative that: (1) Opens with the problem this
 Audience: A Provost or CFO who sees 40 such requests per cycle.
 ```
 
-> 💡 Tip: The strongest budget narratives open with student or mission impact, not with cost. Ask AI to 'rewrite the opening to lead with the problem, not the solution.'
+> **💡 Tip:** The strongest budget narratives open with student or mission impact, not with cost. Ask AI to 'rewrite the opening to lead with the problem, not the solution.'
 
 📝  5.2  Annual Report Narrative Section   ▶  Claude · Microsoft Copilot
 --
@@ -291,7 +297,7 @@ Write a strong letter of recommendation that: (1) Opens with a clear, memorable 
 
 After drafting, flag any language that sounds generic or that I should replace with a real example.
 ```
-> 💡 Tip: Always insert real, specific examples in place of placeholders before sending. AI-generated letters that lack specificity are recognizable and undermine the candidate.
+> **💡 Tip:** Always insert real, specific examples in place of placeholders before sending. AI-generated letters that lack specificity are recognizable and undermine the candidate.
 
 📝  6.2  Performance Feedback Framework (Constructive)   ▶  Claude
 --
@@ -305,7 +311,7 @@ Help me draft feedback that: (1) Opens with genuine recognition of strengths (sp
 This is for a formal performance review document.
 ```
 
-> 💡 Tip: This is one of the highest-value uses of AI for managers. The SBI framework (Situation-Behavior-Impact) is well-represented in Claude's training — you can ask it to format the feedback using SBI explicitly.
+> **💡 Tip:** This is one of the highest-value uses of AI for managers. The SBI framework (Situation-Behavior-Impact) is well-represented in Claude's training — you can ask it to format the feedback using SBI explicitly.
 
 
 
@@ -322,7 +328,7 @@ Tone: Measured, responsible, human. NOT defensive, not corporate-speak. This wil
 
 Note: I will add all specific facts myself after legal review. Draft with [BRACKETS] where specific details go.
 ```
-> 💡 Tip: CRITICAL: All crisis communications MUST be reviewed by UArizona Communications and Legal before release. AI drafts are starting points, never final versions, for sensitive matters.
+> **💡 Tip:** CRITICAL: All crisis communications MUST be reviewed by UArizona Communications and Legal before release. AI drafts are starting points, never final versions, for sensitive matters.
 
 📝  7.2  Community Update After a Difficult Event   ▶  Claude
 --
@@ -335,7 +341,7 @@ Avoid: euphemism, over-formality, passive voice, and anything that sounds like i
 
 ```
 
-> 💡 Tip: Claude is particularly strong at empathetic institutional voice. After the draft, ask: 'Does any sentence sound like it is prioritizing institutional protection over human care? If yes, rewrite it.'
+> **💡 Tip:** Claude is particularly strong at empathetic institutional voice. After the draft, ask: 'Does any sentence sound like it is prioritizing institutional protection over human care? If yes, rewrite it.'
 
 
 
