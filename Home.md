@@ -38,6 +38,16 @@ TIME | MODULE | FORMAT | KEY TOOL(S)
 **Purpose** <br>
 Establish relevance, calibrate baseline understanding, and generate collective curiosity — without lecturing. Leaders in this cohort are highly analytical; they need to feel the strategic stakes before they will invest attention.
 
+|  OPENING QUESTION  |    
+| :-- |
+| "Think of the last Monday morning you sat down to work. How many hours of that day were spent on tasks that feel like they require your unique expertise — versus tasks that are important but fundamentally administrative?" <br><br>Allow 60 seconds of quiet reflection. Then: "Today we are going to move a significant portion of that second category into AI — and redirect your time to the work only you can do." |
+
+**Key Talking Points (8 minutes)** <br>
+* [94% of higher education workers now use AI tools for work](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education) (EDUCAUSE, January 2026). The question is no longer “if” — it’s “how well, and how safely.”
+* Peer institutions already ahead of the curve include MIT’s Office of AI Policy, Stanford’s HAI Executive Education, and Michigan’s AI governance council. The University of Arizona’s ORAI positions U of Arizona among national leaders.
+* Three categories of AI value for executives: (1) _time savings on routine tasks_, (2) _better decisions through rapid information synthesis_, and (3) _institutional risk reduction through consistent, policy-aligned communications_.
+* The tools we use today — Microsoft Copilot, Google Gemini, NotebookLM, and Anthropic Claude — are enterprise-grade, professionally supported, and either institutionally approved or under ORAI review.
+
 ***
 
 
@@ -51,8 +61,7 @@ Demonstrate and practice AI-assisted email drafting, memo composition, and stake
 Before the demo, introduce the CARE prompting framework. Write it visibly on screen or whiteboard:
 
 ### THE CARE FRAMEWORK FOR EXECUTIVE PROMPTING
---
-C — CONTEXT     Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> A — ACTION      State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> R — RESULT      Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>E — EXAMPLE     (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
+C — CONTEXT:  Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> A — ACTION:     State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> R — RESULT: Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>E — EXAMPLE:   (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
 
 Think of AI as a brilliant new chief of staff who knows nothing about U of Arizona yet. Brief it like you would brief a person.
 
@@ -237,7 +246,7 @@ Teach participants a simple mental check before any AI interaction:
 
 THE SAFE CHECK — Before You Paste Into AI
 --
-S — SENSITIVE?     Would this data harm a person (student, employee, donor) if it appeared in a news article? <br> A — AUTHORIZED?    Has ORAI or institutional policy explicitly cleared this data category for this tool? <br> F — FINDABLE?      Could this data uniquely identify an individual even without their name attached? <br> E — ESSENTIAL?     Is this specific data actually necessary for the AI task, or can I describe it in general terms?  If ANY answer is YES, STOP. Use the U of A GenAI platform, consult ORAI, or proceed without the sensitive data.
+S — SENSITIVE?     Would this data harm a person (student, employee, donor) if it appeared in a news article? <br> A — AUTHORIZED?    Has ORAI or institutional policy explicitly cleared this data category for this tool? <br> F — FINDABLE?      Could this data uniquely identify an individual even without their name attached? <br> E — ESSENTIAL?     Is this specific data actually necessary for the AI task, or can I describe it in general terms?  <br>If ANY answer is YES, STOP. Use the U of A GenAI platform, consult ORAI, or proceed without the sensitive data.
 
 **Key Compliance Points  (5 minutes)** <br>
 * FERPA: Any data that identifies a specific student — name, ID, grades, enrollment status, financial aid — is FERPA-protected. Even aggregate data can be FERPA-sensitive if the class size is small enough to enable identification.
@@ -267,7 +276,7 @@ Display on screen and walk through this structure:
 
 ANATOMY OF A UNIVERSITY EXECUTIVE POWER PROMPT
 --
-1.  ROLE ASSIGNMENT:     'Act as an experienced Chief of Staff at a major research university...' <br>2.  CONTEXT:             '...I am preparing a recommendation to the Provost on...' <br>3.  AUDIENCE:            '...The audience is the Board of Trustees, who are non-academic but financially sophisticated...' <br>4.  TASK:                '...Draft a two-page executive summary that...' <br>5.  CONSTRAINTS:         '...Use plain language (no academic jargon). Include exactly 3 recommendations. Keep to 400 words.' <br>6.  FORMAT:              '...Structure as: Situation / Recommendation / Risk / Next Step.' <br>7.  TONE:                '...The tone should be confident, measured, and solution-oriented.'  You do not need all 7 elements every time. But the more you provide, the better the output.
+1.  ROLE ASSIGNMENT:     'Act as an experienced Chief of Staff at a major research university...' <br>2.  CONTEXT:             '...I am preparing a recommendation to the Provost on...' <br>3.  AUDIENCE:            '...The audience is the Board of Trustees, who are non-academic but financially sophisticated...' <br>4.  TASK:                '...Draft a two-page executive summary that...' <br>5.  CONSTRAINTS:         '...Use plain language (no academic jargon). Include exactly 3 recommendations. Keep to 400 words.' <br>6.  FORMAT:              '...Structure as: Situation / Recommendation / Risk / Next Step.' <br>7.  TONE:                '...The tone should be confident, measured, and solution-oriented.'  <br><br>You do not need all 7 elements every time. But the more you provide, the better the output.
 
 
 **Guided Activity — Build YOUR Library  (12 minutes)**
@@ -313,10 +322,10 @@ WEEK 2  —  MEETING PREP:  Use AI to generate your agenda AND your pre-read 
 
 WEEK 3  —  DOCUMENT SYNTHESIS:  Upload one strategic document or report you need to read into NotebookLM. Ask it your top 5 questions instead of reading linearly.  
 
-WEEK 4  —  SHARE & LEAD:  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.  AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
+WEEK 4  —  SHARE & LEAD:  Share one AI workflow with your direct reports. Lead by example. Encourage one team member to try AI for their own most time-consuming task.   <br><br>AFTER 30 DAYS:  Return to this session's goals. Which saved you the most time? What needed human judgment? Where did AI fall short? Update your prompt library accordingly.
 
 
 ***
 
 Created: 07/14/2026 (C. Lizárraga)
-Update: 07/14/2026 (C. Lizárraga)
+Update: 07/21/2026 (C. Lizárraga)
