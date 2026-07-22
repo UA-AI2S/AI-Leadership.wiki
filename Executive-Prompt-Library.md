@@ -197,7 +197,7 @@ Format as a comparison table.
 ```
 I am a [ROLE] at the University of Arizona. I need to communicate our unit's top 3 priorities for [ACADEMIC YEAR] to my team of [NUMBER] [faculty/staff/administrators]. The priorities are: (1) [PRIORITY 1], (2) [PRIORITY 2], (3) [PRIORITY 3].
 
-Write a compelling, authentic message from me that: (1) Connects these priorities to the broader UArizona mission and strategic plan, (2) Explains WHY these specific priorities, not just what they are, (3) Describes what success looks like at year-end, (4) Invites collaboration and acknowledges challenges ahead.
+Write a compelling, authentic message from me that: (1) Connects these priorities to the broader U of A mission and strategic plan, (2) Explains WHY these specific priorities, not just what they are, (3) Describes what success looks like at year-end, (4) Invites collaboration and acknowledges challenges ahead.
 
 Tone: Inspirational but honest. Not corporate. Length: 4–5 paragraphs.
 ```
@@ -248,8 +248,8 @@ I am researching how peer institutions handle [TOPIC — AI governance, online p
 
 • List 4–5 specific approaches used at peer R1 universities (name institutions where possible)
 • For each: what is their approach, what evidence suggests it works, what are the known drawbacks?
-• What approaches are most relevant to a university with UArizona's profile (large public land-grant, R1, diverse student body, significant research enterprise)?
-• Identify 1–2 practices that appear underexplored in the sector that UArizona could pioneer.
+• What approaches are most relevant to a university with U of A's profile (large public land-grant, R1, diverse student body, significant research enterprise)?
+• Identify 1–2 practices that appear underexplored in the sector that U of A could pioneer.
 
 ```
 
@@ -328,7 +328,7 @@ Tone: Measured, responsible, human. NOT defensive, not corporate-speak. This wil
 
 Note: I will add all specific facts myself after legal review. Draft with [BRACKETS] where specific details go.
 ```
-> **💡 Tip:** CRITICAL: All crisis communications MUST be reviewed by UArizona Communications and Legal before release. AI drafts are starting points, never final versions, for sensitive matters.
+> **💡 Tip:** CRITICAL: All crisis communications MUST be reviewed by U of A Communications and Legal before release. AI drafts are starting points, never final versions, for sensitive matters.
 
 📝  7.2  Community Update After a Difficult Event   ▶  Claude
 --
