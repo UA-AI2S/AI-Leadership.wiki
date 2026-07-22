@@ -1,8 +1,8 @@
-## AI Tool Reference Guide
+**AI Tool Reference Guide**
 
 Use this matrix to select the right tool for each task. All tools listed have enterprise-grade versions suitable for internal (Yellow-tier) data when accessed through institutional accounts. Never use free consumer tiers with non-public institutional data.
 
-**Capability Comparison Matrix** <br>
+### Capability Comparison Matrix
 
 
 Use Case | M365 Copilot | Google Gemini | NotebookLM | Claude (Anthropic)
@@ -19,7 +19,7 @@ Works within M365 apps | ★★★★★ | ★☆☆☆☆ | ★☆☆☆☆ | �
 Works within Google apps | ★☆☆☆☆ | ★★★★★ | ★★★★★ | ★★☆☆☆
 
 
-**Tool Profiles**
+### Tool Profiles
 
 **Microsoft 365 Copilot** <br>
 Best for: Users deeply embedded in the Microsoft ecosystem (Outlook, Teams, Word, PowerPoint, Excel). Copilot integrates directly into the applications you already use daily.<br>
