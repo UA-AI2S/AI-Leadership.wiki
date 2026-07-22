@@ -13,7 +13,7 @@ Upon completing this session, participants will be able to:
 2. Use Microsoft Copilot, Google Gemini, Google NotebookLM, and Anthropic Claude for at least three distinct executive workflows.
 3. Compose professional emails, policy memos, and stakeholder communications with AI assistance — in under 5 minutes.
 4. Synthesize multi-document briefing packets using NotebookLM's source-grounded analysis.
-5. Apply U of Arizona's Responsible AI framework: know what data to protect, which tools to use for which content, and when NOT to use AI.
+5. Apply U of A's Responsible AI framework: know what data to protect, which tools to use for which content, and when NOT to use AI.
 6. Build and maintain a personal Executive Prompt Library as a reusable professional asset.
 7. Commit to a specific 30-day AI integration plan for their own leadership role.
 
@@ -28,7 +28,7 @@ TIME | MODULE | FORMAT | KEY TOOL(S)
 0:15–0:40 | MODULE 2 — AI for Executive Communications | Live Demo + Hands-On Activity | Copilot · Gemini · Claude
 0:40–1:00 | MODULE 3 — AI for Strategic Intelligence | Live Demo + Pair Activity | NotebookLM · Claude
 1:00–1:05 | ⏸  BREAK | — | —
-1:05–1:25 | MODULE 4 — Responsible AI: Privacy, Ethics & Policy | Workshop + Discussion | U of Arizona AI Policy
+1:05–1:25 | MODULE 4 — Responsible AI: Privacy, Ethics & Policy | Workshop + Discussion | U of A AI Policy
 1:25–1:45 | MODULE 5 — Building Your Executive Prompt Library | Guided Practice | All Tools
 1:45–2:00 | CLOSING — Commitments & Next Steps | Reflection + Action Planning | 30-Day Plan Card
 
@@ -50,7 +50,7 @@ Establish relevance, calibrate baseline understanding, and generate collective c
 
 **Key Talking Points (8 minutes)** <br>
 * [94% of higher education workers now use AI tools for work](https://www.educause.edu/research/2026/the-impact-of-ai-on-work-in-higher-education) (EDUCAUSE, January 2026). The question is no longer “if” — it’s “how well, and how safely.”
-* Peer institutions already ahead of the curve include MIT’s Office of AI Policy, Stanford’s HAI Executive Education, and Michigan’s AI governance council. The University of Arizona’s ORAI positions U of Arizona among national leaders.
+* Peer institutions already ahead of the curve include MIT’s Office of AI Policy, Stanford’s HAI Executive Education, and Michigan’s AI governance council. The University of Arizona’s ORAI positions U of A among national leaders.
 * Three categories of AI value for executives: (1) _time savings on routine tasks_, (2) _better decisions through rapid information synthesis_, and (3) _institutional risk reduction through consistent, policy-aligned communications_.
 * The tools we use today — Microsoft Copilot, Google Gemini, NotebookLM, and Anthropic Claude — are enterprise-grade, professionally supported, and either institutionally approved or under ORAI review.
 
@@ -69,7 +69,7 @@ Before the demo, introduce the CARE prompting framework. Write it visibly on scr
 ### THE CARE FRAMEWORK FOR EXECUTIVE PROMPTING
 **C — CONTEXT:**  Give AI the background it needs. Who are you? Who is the audience? What is the situation? <br> **A — ACTION:**     State exactly what you want AI to do. Draft, summarize, rewrite, translate in tone. <br> **R — RESULT:** Describe the desired output. 3 paragraphs. Bullet points. Formal letter format. Under 200 words. <br>**E — EXAMPLE:**   (Optional but powerful) Paste a sample of your own writing so AI matches your voice.  
 
-Think of AI as a brilliant new chief of staff who knows nothing about U of Arizona yet. Brief it like you would brief a person.
+Think of AI as a brilliant new chief of staff who knows nothing about U of A yet. Brief it like you would brief a person.
 
 **Live Demo 1 — Email Drafting  (5 minutes)** <br>
 A demonstration using Microsoft Copilot in Outlook OR Claude.ai with the following scenario:
@@ -153,7 +153,7 @@ Facilitator: Call on 2 volunteers to share what they wrote. Emphasize that the p
 Demonstrate AI's most transformative executive capability: synthesizing large volumes of information — reports, policies, meeting transcripts, research documents — into actionable intelligence in minutes rather than hours.
 
 **Live Demo 3 — NotebookLM Document Synthesis (7 minutes)** <br>
-Navigate live to notebooklm.google.com. Upload 2–3 pre-prepared institutional documents (use public U of Arizona strategic plan documents, ORAI guidelines, or a publicly available AAUP policy brief). 
+Navigate live to notebooklm.google.com. Upload 2–3 pre-prepared institutional documents (use public U of A strategic plan documents, ORAI guidelines, or a publicly available AAUP policy brief). 
 
 Demonstrate:<br>
 * Creating a Notebook and uploading 3 documents simultaneously.
@@ -163,18 +163,18 @@ Demonstrate:<br>
 📝  DEMO PROMPT — Cross-Document Policy Analysis   ▶  Google NotebookLM
 --
 ```
-I have uploaded three documents: the U of Arizona Strategic Plan 2025, the 
+I have uploaded three documents: the U of A Strategic Plan 2025, the 
 ORAI AI Guidelines, and a recent EDUCAUSE report on AI in higher education. 
 Based only on these documents: 
 
 1. What are the three most significant areas where AI adoption aligns 
-with U of Arizona's stated strategic priorities? 
+with U of A's stated strategic priorities? 
 
 2. Where do the ORAI guidelines create constraints that may slow 
 adoption? Be specific — quote the document. 
 
 3. What gaps exist between where peer institutions are heading and what 
-U of Arizona's current framework addresses?
+U of A's current framework addresses?
 ```
 
 > 💡 **Tip:** NotebookLM cites sources by number in its response. Click any citation to highlight the exact sentence in the original document. >This is the key differentiator — it cannot hallucinate sources because it is grounded in only what you uploaded.
@@ -227,7 +227,7 @@ Discuss: Did AI surface any dimension you hadn't considered? What would you need
 
 
 
-1:05 – 1:25 | MODULE 4:  Responsible AI — Privacy, Ethics & UArizona Policy | 20 minutes
+1:05 – 1:25 | MODULE 4:  Responsible AI — Privacy, Ethics & U of A Policy | 20 minutes
 -- | -- | --
 
 
@@ -236,7 +236,7 @@ Discuss: Did AI surface any dimension you hadn't considered? What would you need
 
 Establish confident, non-anxious literacy around AI risks. Leaders need to use AI boldly — and they need a clear mental model of what to protect. Anxiety and vagueness are the enemies of good institutional AI governance.
 
-**U of Arizona Data Classification for AI Use  (6 minutes)** <br>
+**U of A Data Classification for AI Use  (6 minutes)** <br>
 Frame with a simple 3-tier model. Facilitator presents this table:
 
 
@@ -257,7 +257,7 @@ THE SAFE CHECK — Before You Paste Into AI
 **Key Compliance Points  (5 minutes)** <br>
 * **FERPA:** Any data that identifies a specific student — name, ID, grades, enrollment status, financial aid — is FERPA-protected. Even aggregate data can be FERPA-sensitive if the class size is small enough to enable identification.
 * **HIPAA:** Any health or wellness data about employees or students. This includes Employee Assistance Program records and disability accommodations.
-* **Attorney-Client Privilege:** Communications with UArizona General Counsel are privileged. Never paste legal counsel emails into an AI tool.
+* **Attorney-Client Privilege:** Communications with U o A General Counsel are privileged. Never paste legal counsel emails into an AI tool.
 * **Vendor Security:** Microsoft Copilot in M365 enterprise does NOT train on your data. Consumer tools (ChatGPT free tier, Claude.ai free tier, Gemini free tier) may. Use enterprise or institutional accounts.
 
 **Discussion — 6 minutes** <br>
