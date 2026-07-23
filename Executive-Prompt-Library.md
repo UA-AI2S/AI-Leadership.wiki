@@ -11,7 +11,27 @@ Conventions:  [BRACKETS] = Replace with your specific information.  ★ = Facili
 ### CATEGORY 1 — Email & Professional Correspondence
 
 
-📝  ★  1.1  Empathetic Response to Faculty Concern   ▶  Claude · Microsoft Copilot · Gemini
+📝  ★  1.1  A university Dean needs to send a message to faculty about a new AI policy following a leadership council decision.   ▶  Microsoft Copilot
+
+Step 1 — Open a new email in Outlook, click the Copilot icon ("Draft with Copilot")
+
+Step 2 — Enter this prompt:
+```
+Draft a professional email to all college faculty announcing that the 
+University has adopted a formal Generative AI Academic Integrity Policy 
+effective Fall 2026. Tone should be collegial and forward-looking, not 
+punitive. Include: (1) rationale for the policy, (2) three key faculty 
+obligations under the policy, (3) a call to action to attend a 
+mandatory training session on August 14, 2026, and (4) a link 
+placeholder for the full policy document. Keep it under 300 words.
+```
+Refinement prompts you can issue inline:
+
+* "Make the tone more urgent without being alarmist."
+* "Shorten the obligations section to one sentence each."
+* "Add a sentence acknowledging faculty concerns about workload."
+
+📝  ★  1.2  Empathetic Response to Faculty Concern   ▶  Claude · Microsoft Copilot · Gemini
 --
 ```
 Act as my chief of staff. I am a [Dean/VP/Director] at the University of 
@@ -29,7 +49,7 @@ Tone: Empathetic, professional, direct. Length: 3 paragraphs maximum.
 
 > 💡 **Tip:** After reading the draft, ask: 'Make the second paragraph more specific about [timeline/process/contact]. Remove any passive voice.'
 
-📝  1.2  Donor Acknowledgment Letter   ▶  Microsoft Copilot · Claude
+📝  1.3  Donor Acknowledgment Letter   ▶  Microsoft Copilot · Claude
 --
 ```
 I am a [role] at the University of Arizona. A donor has contributed [GIFT 
@@ -50,7 +70,7 @@ Tone: Warm, genuine, not transactional. Length: 1 page maximum.
 
 
 
-📝  1.3  Campus-Wide Policy Announcement (Plain Language)   ▶  Gemini · Claude
+📝  1.4  Campus-Wide Policy Announcement (Plain Language)   ▶  Gemini · Claude
 --
 ```
 I need to communicate a new policy to all [faculty / staff / students / 
@@ -69,7 +89,7 @@ Format: Short paragraphs, one key-action call-out box. Subject line included.
 
 
 
-📝  1.4  Declining a Request Professionally   ▶  Claude · Microsoft Copilot
+📝  1.5  Declining a Request Professionally   ▶  Claude · Microsoft Copilot
 --
 ```
 I am a [ROLE] at the University of Arizona. I need to decline a request 
@@ -88,7 +108,7 @@ Tone: Decisive but collegial. Length: 2 paragraphs.
 > 💡 **Tip:** The hardest part of a decline email is the opening. Ask AI: 'Rewrite the first sentence so it does not begin with I, We, or Unfortunately.'
 
 
-📝  1.5  Multilingual Communication (Spanish)   ▶  Google Gemini · Claude
+📝  1.6  Multilingual Communication (Spanish)   ▶  Google Gemini · Claude
 --
 ```
 Translate the following institutional communication into professional, 
