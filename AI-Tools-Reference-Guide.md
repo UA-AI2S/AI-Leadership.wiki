@@ -72,7 +72,7 @@ The University of Arizona's own AI platform, providing curated LLM access within
 **Key features:** Multiple LLM options, institutional data agreements, campus-wide governance <br> 
 **Data security:** Highest institutional assurance — designed for university use cases <br> 
 **Best U of A use case:** Any AI task involving internal university data, personnel discussions (in general terms), budget planning <br>
-**About GenAI Platform:** [Info](https://responsibleai.arizona.edu/u-of-a-gen-ai)
+**About GenAI Platform:** [Info](https://responsibleai.arizona.edu/u-of-a-gen-ai)<br>
 **LLM Models:**
 * Anthropic (Haiku 4.5, Sonnet 4.6, Opus 4.6)
 * Google (Gemma 3 12b)
