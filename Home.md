@@ -7,6 +7,7 @@
 
 <p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Leadership_Strategy_Infographic.png" width=1000>
 
+**AI Generated Image**
 
 ***
 
