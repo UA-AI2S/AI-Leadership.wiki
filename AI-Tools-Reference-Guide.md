@@ -44,7 +44,7 @@ Google Gemini (Workspace Integration)
 **Data security:** Google Workspace enterprise accounts have data protection agreements. Consumer Gmail accounts do not. <br> 
 **Best U of A use case:** Long document analysis, research synthesis, multilingual communications <br> 
 
-Google NotebookLM
+Gemini Notebook (Google NotebookLM)
 --
 **Best for:** Deep analysis of your own documents. Unlike other AI tools, NotebookLM ONLY uses the documents you upload — it cannot hallucinate facts from outside your sources. It always cites the exact source of every claim. <br>
 **Access:** notebooklm.google.com — use your institutional Google account <br>
