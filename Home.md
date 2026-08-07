@@ -152,7 +152,7 @@ Facilitator: Call on 2 volunteers to share what they wrote. Emphasize that the p
 Demonstrate AI's most transformative executive capability: synthesizing large volumes of information — reports, policies, meeting transcripts, research documents — into actionable intelligence in minutes rather than hours.
 
 **Live Demo 3 — NotebookLM Document Synthesis (7 minutes)** <br>
-Navigate live to notebooklm.google.com. Upload 2–3 pre-prepared institutional documents (use public U of A strategic plan documents, ORAI guidelines, or a publicly available AAUP policy brief). 
+Navigate live to [notebooklm.google.com](https://notebooklm.google/). Upload 2–3 pre-prepared institutional documents (use public U of A strategic plan documents, ORAI guidelines, or a publicly available AAUP policy brief). 
 
 Demonstrate:<br>
 * Creating a Notebook and uploading 3 documents simultaneously.
