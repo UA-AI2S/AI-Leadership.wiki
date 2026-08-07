@@ -1,3 +1,8 @@
+**This page:** [**https://tinyurl.com/UA-AILeadership**](https://tinyurl.com/UA-AILeadership) <br>
+**Supporting Slides:** [**https://tinyurl.com/UA-AILeadership-Slides**](https://tinyurl.com/UA-AILeadership-Slides)
+
+***
+
 ## Welcome to the AI-Leadership Trainings!
 
 <p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Leadership_Strategy_Infographic.png" width=1000>
