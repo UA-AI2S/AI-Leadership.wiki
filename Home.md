@@ -1,8 +1,7 @@
 ## Welcome to the AI-Leadership Trainings!
 
-<p><img src="https://images.unsplash.com/photo-1739036868260-c26b292cd85d?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
+<p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Leadership_Strategy_Infographic.png" width=1000>
 
-**Image credit:** [Igor Omilaev](https://unsplash.com/@omilaev). Unsplash.com.
 
 ***
 
