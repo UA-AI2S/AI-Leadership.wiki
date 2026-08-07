@@ -1,6 +1,6 @@
-<p><img src="https://images.unsplash.com/photo-1674027444485-cec3da58eef4?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1000>
+<p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/Academic_Leadership_AI_Prompt_Guide.png" width=1000>
 
-**Image credit:** [Growtika](https://unsplash.com/@growtika). Unsplash.com.
+**AI generated image**
 
 ***
 
@@ -371,4 +371,4 @@ Avoid: euphemism, over-formality, passive voice, and anything that sounds like i
 ***
 
 Created: 07/14/2026 (C. Lizárraga) <br>
-Updated: 07/21/2026 (C.  Lizárraga)
+Updated: 08/07/2026 (C.  Lizárraga)
