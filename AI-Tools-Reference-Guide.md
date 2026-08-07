@@ -1,7 +1,7 @@
 
 <p><img src="https://github.com/UA-AI2S/AI-Leadership/blob/main/images/AI_Tools_Selection_Reference_Guide.png" width=1000>
 
-**AI Generated Image**
+**AI generated image**
 
 ***
 
