@@ -160,6 +160,8 @@ Demonstrate AI's most transformative executive capability: synthesizing large vo
 **Live Demo 3 — NotebookLM Document Synthesis (7 minutes)** <br>
 Navigate live to [notebooklm.google.com](https://notebooklm.google/). Upload 2–3 pre-prepared institutional documents (use public U of A strategic plan documents, ORAI guidelines, or a publicly available AAUP policy brief). 
 
+**See this:** [**AI & Society Selected Readings Collection**](https://github.com/UA-AI2S/AI-Champions/wiki/AI-&-Society-Collections)
+
 Demonstrate:<br>
 * Creating a Notebook and uploading 3 documents simultaneously.
 * Asking a strategic synthesis question across all sources:
